@@ -64,8 +64,8 @@ bars and the handler returns that batch's orders (possibly none).
 
 ## Badges
 
-![competition](https://make.fun/badge/btc-race-24h-20261201-0200.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-0200/cyrus2k2/btc-trend-rider-24h-r2/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-0200/cyrus2k2/btc-trend-rider-24h-r2/reward.svg)
+[![competition](https://make.fun/badge/btc-race-24h-20261201-0200.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-0200/cyrus2k2/btc-trend-rider-24h-r2/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-0200/cyrus2k2/btc-trend-rider-24h-r2/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200)
 
 Contest: https://make.fun/bounty/btc-race-24h-20261201-0200
